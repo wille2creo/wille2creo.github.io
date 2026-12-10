@@ -135,16 +135,10 @@ improvement, not a scheduled implementation task.
 
 ## Home preview and chronology
 
-Each language's first home page leads with its most recent visible article
-that has artwork and explicitly sets `artwork.home_preview: true`, even when
-newer articles have no artwork. The image remains paired with its own title,
-date, and article link, without an extra editorial label.
-
-The remaining articles follow publication dates, newest first, across the
-listing and later pages. Exclude the lead article from that sequence so it
-appears only once. The lead counts toward the first page's entry limit;
-pagination keeps the same page size and total article count. If a language
-has no enabled artwork, its entire listing stays in date order.
+Each language's home lists visible articles by publication date, newest
+first, across all pages. The first article can display a lead image if it
+has artwork and sets `artwork.home_preview: true`. The image sits alongside
+the article's own title, date, and link within its regular entry slot.
 
 The lead uses `artwork.preview` when provided, otherwise the main artwork.
 A preview can have its own `type`, light asset, optional dark edition, and

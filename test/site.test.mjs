@@ -64,9 +64,8 @@ test('published pages expose metadata and resolve local navigation and assets', 
       }
       if (!document.body.classList.contains('layout--home')) continue;
       const entries = [...document.querySelectorAll('.journal-feature,.journal-entry')];
-      const dates = [...document.querySelectorAll('.journal-entry')]
-        .map(entry => entry.querySelector('time').dateTime);
-      assert.deepEqual(dates, [...dates].sort().reverse(), `${route}: chronology`);
+      const dates = entries.map(entry => Date.parse(entry.querySelector('time').dateTime));
+      assert.deepEqual(dates, [...dates].sort((a, b) => b - a), `${route}: chronology`);
       const links = entries.map(entry => entry.querySelector('a').getAttribute('href'));
       assert.equal(new Set(links).size, links.length, `${route}: repeated entry`);
       if (/\/p\//.test(route)) {

@@ -5,37 +5,19 @@ layout: default
   | where: "locale", page.locale
   | where_exp: "post", "post.hidden != true"
   | sort: "date" | reverse %}
-{% assign featured = nil %}
-{% for post in posts %}
-  {% if post.artwork.home_preview == true and post.artwork.light %}
-    {% assign featured = post %}
-    {% break %}
-  {% endif %}
-{% endfor %}
-{% assign entries = posts %}
 {% assign offset = paginator.page | minus: 1 | times: paginator.per_page %}
-{% assign limit = paginator.per_page %}
-{% if featured %}
-  {% assign entries = posts | where_exp: "post", "post.id != featured.id" %}
-  {% comment %}The lead occupies one of the first page's entry slots.{% endcomment %}
-  {% if paginator.page == 1 %}
-    {% assign limit = limit | minus: 1 %}
-  {% else %}
-    {% assign offset = offset | minus: 1 %}
-  {% endif %}
-{% endif %}
-{% assign entries = entries | slice: offset, limit %}
+{% assign entries = posts | slice: offset, paginator.per_page %}
+{% assign lead = entries.first %}
 <div id="main" role="main">
   {% if paginator.page > 1 %}
     <h1 class="sr-only">{{ page.title }}: {{ paginator.page }}</h1>
   {% endif %}
   {{ content }}
   <div id="posts"></div>
-  {% unless paginator.page > 1 %}
-    {% if featured %}
-      {% include journal-feature.html post=featured %}
-    {% endif %}
-  {% endunless %}
+  {% if paginator.page == 1 and lead.artwork.home_preview == true and lead.artwork.light %}
+    {% include journal-feature.html post=lead %}
+    {% assign entries = entries | slice: 1, paginator.per_page %}
+  {% endif %}
   <div class="journal-entries">
     {% for post in entries %}
       {% include journal-entry.html post=post %}

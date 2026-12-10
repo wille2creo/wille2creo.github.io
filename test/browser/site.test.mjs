@@ -141,19 +141,18 @@ test('language, search, failure recovery, focus, and theme persistence work', as
 test('pagination, contents, archive fragments, and the native image viewer integrate', async () => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(base + '/en/');
-  const featuredRoute = await page.locator('.journal-feature__link').getAttribute('href');
-  const featuredTitle = await page.locator('.journal-feature h2').innerText();
-  assert.ok(!(await page.locator('.journal-entry h2').allTextContents())
-    .includes(featuredTitle));
-  await page.locator('.journal-feature__link').click();
-  await page.waitForURL(base + featuredRoute);
-  assert.equal(await page.locator('h1').innerText(), featuredTitle);
+  const firstPost = page.locator('.journal-feature__link, .journal-entry__link').first();
+  const postRoute = await firstPost.getAttribute('href');
+  const postTitle = await firstPost.locator('h2').innerText();
+  await firstPost.click();
+  await page.waitForURL(base + postRoute);
+  assert.equal(await page.locator('h1').innerText(), postTitle);
   await page.goto(base + '/zh/');
-  assert.ok(await page.locator('.journal-feature__link').isVisible());
+  const lastDate = await page.locator('#main article time').last().getAttribute('datetime');
   await page.locator('.pagination').getByRole('link', { name: '2', exact: true }).click();
   await page.waitForURL('**/zh/p/2/#posts');
-  assert.equal(await page.locator('.journal-feature').count(), 0);
-  assert.ok(await page.locator('.journal-entry').count() > 0);
+  const nextDate = await page.locator('.journal-entry time').first().getAttribute('datetime');
+  assert.ok(Date.parse(nextDate) <= Date.parse(lastDate));
   await page.goto(base + '/2026/10/17/达科他五日/');
   assert.equal(await page.locator('[data-toc]').evaluate(e => e.open), false);
   await page.locator('[data-toc] summary').click();

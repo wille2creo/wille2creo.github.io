@@ -182,13 +182,23 @@ test('home wordmarks appear in the masthead as the intro scrolls away', async ()
   }
 });
 
-test('language, search, failure recovery, focus, and theme persistence work', async () => {
+test('the language switch shows the current language and opens the other home', async () => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(base + '/');
   await page.getByRole('link', { name: 'English — Übersicht' }).click();
   await page.waitForURL(base + '/en/');
-  await page.locator('.site-control--language').click();
+  const languageSwitch = page.locator('.site-control--language');
+  assert.equal((await languageSwitch.innerText()).trim(), 'EN');
+  await languageSwitch.click();
   await page.waitForURL(base + '/zh/');
+  assert.equal((await languageSwitch.innerText()).trim(), '中');
+  await languageSwitch.click();
+  await page.waitForURL(base + '/en/');
+});
+
+test('search, failure recovery, focus, and theme persistence work', async () => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(base + '/zh/');
   const toggle = page.locator('[data-search-toggle]');
   await toggle.click();
   await page.locator('#search').fill('达科他');

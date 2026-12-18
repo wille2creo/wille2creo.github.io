@@ -45,7 +45,7 @@
       hreflang="{{ other_locale }}"
       aria-label="{{ labels.current_label }}: {{ current_language.language_name }}; {{ labels.switch_to_label }} {{ other_language.language_name }}"
       title="{{ labels.switch_to_label }} {{ other_language.language_name }}">
-      {{ other_language.label }}
+      {{ current_language.label }}
     </a>
   {% endunless %}
 </div>

@@ -107,8 +107,8 @@ and language pagination.
 
 The root `/` is a language selector. The Chinese home is `/zh/`; the English
 home is `/en/`. Both use the same visual styles and seal, with separate brands
-and introductory text. The language switch shows the destination
-`中` or `EN` and opens that language's home when clicked, including on a post.
+and introductory text. The language switch shows the current language (`中` or
+`EN`) and opens the other language's home when clicked, including on a post.
 
 Put Chinese posts in `_posts/zh/` and English posts in `_posts/en/`. Posts
 default to `locale: zh-CN`; add `locale: en` to every English post. The folder

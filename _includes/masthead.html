@@ -1,19 +1,19 @@
 {% assign locale = include.locale | default: site.locale %}
 {% comment %}
   Based on minimal-mistakes-jekyll 4.28.1. Local delta: select the brand,
-  home and navigation by locale, with a compact menu on narrow screens.
+  home and navigation by locale.
 {% endcomment %}
 {% assign language = site.data.languages[locale] %}
-
+{% assign navigation_label = site.data.ui-text[locale].primary_navigation %}
 {% capture navigation_links %}
-          {%- for link in site.data.navigation[locale] -%}
-            <li class="masthead__menu-item">
-              <a href="{{ link.url | relative_url }}"
-                {% if page.url == link.url %}aria-current="page"{% endif %}>
-                {{- link.title -}}
-              </a>
-            </li>
-          {%- endfor -%}
+  {%- for link in site.data.navigation[locale] -%}
+    <li>
+      <a href="{{ link.url | relative_url }}"
+        {% if page.url == link.url %}aria-current="page"{% endif %}>
+        {{- link.title -}}
+      </a>
+    </li>
+  {%- endfor -%}
 {% endcapture %}
 
 <div class="masthead"
@@ -21,26 +21,20 @@
     data-home-masthead data-intro-visible
   {% endif %}>
   <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="site-nav"
-        aria-label="{{ site.data.ui-text[locale].primary_navigation }}">
-        <a class="site-title site-brand"
-          href="{{ language.home | relative_url }}">
-          {{ language.brand | escape_once | strip }}
-        </a>
-        <ul class="visible-links">
-          {{ navigation_links }}
-        </ul>
-        <details class="compact-nav">
-          <summary aria-label="{{ site.data.ui-text[locale].primary_navigation }}">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-          </summary>
-          <ul class="compact-nav__links">{{ navigation_links }}</ul>
-        </details>
-      </nav>
-      {% include site-controls.html locale=locale %}
-    </div>
+    <a class="site-title site-brand" href="{{ language.home | relative_url }}">
+      {{ language.brand | escape_once | strip }}
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="{{ navigation_label }}">
+      <ul class="visible-links">{{ navigation_links }}</ul>
+      <details class="compact-nav">
+        <summary class="site-control" aria-label="{{ navigation_label }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </summary>
+        <ul class="compact-nav__links">{{ navigation_links }}</ul>
+      </details>
+    </nav>
+    {% include site-controls.html locale=locale %}
   </div>
 </div>

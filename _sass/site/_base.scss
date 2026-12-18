@@ -51,6 +51,7 @@ button:focus-visible {
 }
 
 .masthead__inner-wrap {
+  display: flex;
   width: calc(100% - var(--site-gutter) * 2);
   max-width: var(--site-width);
   min-height: 88px;
@@ -58,8 +59,7 @@ button:focus-visible {
   align-items: center;
 }
 
-.site-nav .visible-links a,
-.site-nav .visible-links a:visited {
+.site-nav .visible-links a {
   margin-inline: 18px;
   padding-block: 12px;
   color: var(--site-nav-ink);
@@ -162,11 +162,7 @@ hr {
 
 @media (max-width: 760px) {
   html {
-    scroll-padding-top: 136px;
-  }
-  .masthead__inner-wrap {
-    min-height: 76px;
-    padding: 12px 0;
+    scroll-padding-top: 85px;
   }
   .page__footer {
     margin-top: 32px;

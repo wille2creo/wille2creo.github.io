@@ -93,6 +93,62 @@ test('entry, both languages, and an article fit desktop, phone and landscape', a
   }
 });
 
+test('mobile mastheads stay on one row across pages and languages', async () => {
+  const routes = [
+    'zh/', 'zh/p/2/', 'archive.html', 'zh/now/', 'zh/about/',
+    '2026/10/17/达科他五日/',
+    'en/', 'en/p/2/', 'en/archive.html', 'en/now/', 'en/about/',
+    '2026/08/30/Thunderstorm/', '404.html',
+  ];
+  for (const width of [320, 390, 541, 760]) {
+    await page.setViewportSize({ width, height: 844 });
+    for (const route of width === 541 ? ['en/about/'] : routes) {
+      const response = await page.goto(`${base}/${route}`);
+      assert.equal(response.status(), 200, route);
+      await page.evaluate(() => document.fonts.ready);
+      const header = page.locator('.masthead');
+      const links = header.locator('.visible-links a');
+      const menu = header.locator('.compact-nav');
+      const summary = menu.locator('summary');
+      const compact = width <= 540;
+      const location = `${route} at ${width}px`;
+      assert.equal(await summary.isVisible(), compact, location);
+      assert.equal(await links.first().isVisible(), !compact, location);
+      const items = [header.locator('.site-title'),
+        ...(compact ? [summary] : await links.all()),
+        ...await header.locator('.site-controls .site-control').all()];
+      const headerBox = await header.boundingBox();
+      assert.ok(headerBox.height <= 64, location);
+      let right = 0;
+      for (const item of items) {
+        const box = await item.boundingBox();
+        assert.ok(box && box.height >= 44, location);
+        assert.ok(box.x >= right - 1, location);
+        right = box.x + box.width;
+        assert.ok(right <= width, location);
+        assert.ok(Math.abs(box.y + box.height / 2 - headerBox.height / 2) < 1,
+          location);
+      }
+      if (width === 320 && route.endsWith('/about/')) {
+        await summary.click();
+        const dropdown = await menu.locator('.compact-nav__links').boundingBox();
+        assert.ok(dropdown.x >= 0 && dropdown.x + dropdown.width <= width,
+          location);
+        assert.equal((await header.boundingBox()).height, headerBox.height);
+        const current = menu.locator('a[aria-current="page"]');
+        await current.focus();
+        await current.press('Escape');
+        assert.equal(await menu.getAttribute('open'), null);
+        assert.ok(await summary.evaluate(item => item === document.activeElement));
+      }
+      if (width === 390 && route.endsWith('/about/')) {
+        const screenshot = `${route.slice(0, 2)}-about-mobile.png`;
+        await page.screenshot({ path: path.join(artifacts, screenshot) });
+      }
+    }
+  }
+});
+
 test('language, search, failure recovery, focus, and theme persistence work', async () => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(base + '/');
@@ -130,7 +186,7 @@ test('language, search, failure recovery, focus, and theme persistence work', as
   await checkVisibleImages();
   await page.screenshot({ path: path.join(artifacts, 'home-dark.png') });
   await page.goto(base + '/en/about/');
-  assert.equal(await page.locator('.visible-links a[aria-current="page"]')
+  assert.equal(await page.locator('.compact-nav a[aria-current="page"]')
     .textContent(), 'About');
   await page.locator('[data-search-toggle]').click();
   await page.locator('#search').fill('Thunderstorm');
@@ -186,13 +242,17 @@ test('pagination, contents, archive fragments, and the native image viewer integ
 });
 
 test('navigation and contents remain available without JavaScript', async () => {
-  const plainContext = await browser.newContext({ javaScriptEnabled: false });
+  const plainContext = await browser.newContext({
+    javaScriptEnabled: false, viewport: { width: 320, height: 700 },
+  });
   try {
     const plain = await plainContext.newPage();
     await plain.goto(base + '/2026/08/30/Thunderstorm/');
     assert.equal(await plain.locator('[data-toc]').getAttribute('open'), '');
     assert.ok(await plain.locator('nav.toc a').first().isVisible());
-    assert.ok(await plain.locator('.visible-links a').first().isVisible());
+    await plain.locator('.compact-nav summary').press('Enter');
+    await plain.locator('.compact-nav').getByRole('link', { name: 'About' }).click();
+    await plain.waitForURL(`${base}/en/about/`);
   } finally {
     await plainContext.close();
   }

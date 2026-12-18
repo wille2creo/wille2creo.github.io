@@ -47,6 +47,20 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     applyTheme();
+    const menu = document.querySelector('.compact-nav');
+    if (menu) {
+      const closeOutside = (event) => {
+        if (menu.open && !menu.contains(event.target)) menu.open = false;
+      };
+      document.addEventListener('click', closeOutside);
+      document.addEventListener('focusin', closeOutside);
+      menu.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape' || !menu.open) return;
+        event.stopPropagation();
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      });
+    }
     const masthead = document.querySelector('[data-home-masthead]');
     const intro = document.querySelector('.site-intro');
     if (masthead && intro) {

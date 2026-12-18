@@ -111,10 +111,13 @@ test('mobile mastheads stay on one row across pages and languages', async () => 
       const menu = header.locator('.compact-nav');
       const summary = menu.locator('summary');
       const compact = width <= 540;
+      const firstHome = route === 'zh/' || route === 'en/';
+      const wordmark = header.locator('.site-title');
       const location = `${route} at ${width}px`;
       assert.equal(await summary.isVisible(), compact, location);
       assert.equal(await links.first().isVisible(), !compact, location);
-      const items = [header.locator('.site-title'),
+      assert.equal(await wordmark.isVisible(), !firstHome, location);
+      const items = [...(firstHome ? [] : [wordmark]),
         ...(compact ? [summary] : await links.all()),
         ...await header.locator('.site-controls .site-control').all()];
       const headerBox = await header.boundingBox();
@@ -145,6 +148,36 @@ test('mobile mastheads stay on one row across pages and languages', async () => 
         const screenshot = `${route.slice(0, 2)}-about-mobile.png`;
         await page.screenshot({ path: path.join(artifacts, screenshot) });
       }
+    }
+  }
+});
+
+test('home wordmarks appear in the masthead as the intro scrolls away', async () => {
+  for (const width of [320, 390, 1440]) {
+    await page.setViewportSize({ width, height: 844 });
+    for (const locale of ['zh', 'en']) {
+      await page.goto(`${base}/${locale}/`);
+      await page.evaluate(() => document.fonts.ready);
+      const header = page.locator('.masthead');
+      const wordmark = header.locator('.site-title');
+      const controls = header.locator('.site-controls');
+      const initialControls = await controls.boundingBox();
+      assert.equal(await wordmark.isVisible(), false);
+
+      await page.locator('.site-intro').evaluate(intro => {
+        window.scrollTo(0, window.scrollY + intro.getBoundingClientRect().bottom);
+      });
+      await wordmark.waitFor({ state: 'visible' });
+      const wordmarkBox = await wordmark.boundingBox();
+      assert.ok(wordmarkBox.x + wordmarkBox.width <= initialControls.x);
+      assert.deepEqual(await controls.boundingBox(), initialControls);
+      if (width === 390) {
+        const screenshot = `${locale}-home-scrolled.png`;
+        await page.screenshot({ path: path.join(artifacts, screenshot) });
+      }
+
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await wordmark.waitFor({ state: 'hidden' });
     }
   }
 });

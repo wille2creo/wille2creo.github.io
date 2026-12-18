@@ -22,12 +22,19 @@ html[lang="en"] .site-brand {
 html[lang="en"] .masthead .site-title {
   font-size: 31px;
 }
+.masthead[data-home-masthead] .site-title {
+  transition: opacity 200ms ease-out, transform 200ms var(--ease-out);
+}
 .masthead[data-intro-visible] .site-title {
   visibility: hidden;
+  opacity: 0;
+  transform: translateY(4px);
 }
-@media (max-width: 760px), (scripting: none) {
+@media (scripting: none) {
   .masthead[data-intro-visible] .site-title {
     visibility: visible;
+    opacity: 1;
+    transform: none;
   }
 }
 

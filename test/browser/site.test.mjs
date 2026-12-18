@@ -132,12 +132,20 @@ test('mobile mastheads stay on one row across pages and languages', async () => 
         assert.ok(Math.abs(box.y + box.height / 2 - headerBox.height / 2) < 1,
           location);
       }
-      if (width === 320 && route.endsWith('/about/')) {
+      if (compact && route.endsWith('/about/')) {
         await summary.click();
         const dropdown = await menu.locator('.compact-nav__links').boundingBox();
         assert.ok(dropdown.x >= 0 && dropdown.x + dropdown.width <= width,
           location);
         assert.equal((await header.boundingBox()).height, headerBox.height);
+        for (const link of await menu.locator('.compact-nav__links a').all()) {
+          const box = await link.boundingBox();
+          assert.ok(box.width >= 44 && box.height >= 44, location);
+        }
+        if (width === 390) {
+          const screenshot = `${route.slice(0, 2)}-mobile-menu.png`;
+          await page.screenshot({ path: path.join(artifacts, screenshot) });
+        }
         const current = menu.locator('a[aria-current="page"]');
         await current.focus();
         await current.press('Escape');

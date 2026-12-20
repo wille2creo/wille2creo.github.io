@@ -52,7 +52,8 @@ export async function render(markdown, css) {
     const mathStyles = content.querySelector('#MJX-SVG-styles').textContent;
     const publication = content.querySelector('#publication');
     publication.outerHTML = inlineFragment(publication.outerHTML, css + mathStyles, {
-      loadRemoteStylesheets: false,
+      linkTags: 'remove',
+      keepUninlinedCss: 'none',
     });
     for (const node of content.querySelectorAll('mjx-container')) {
       const wrapper = content.createElement('span');

@@ -27,9 +27,15 @@ This brings to mind Buddhist contemplation, though the two are not the same. The
 
 When a thought arises, how, exactly, am I to observe it? To contemplate “myself” seems to require a lucid, stable self to keep watch, with thoughts arriving as disturbances to that position. To contemplate the thoughts, on the other hand, is all too easily to follow them wherever they lead. The difficulty is in stopping.
 
-The Chinese text is quite practical here. Looking at the tip of the nose means to “take a single look when first entering stillness, establish a guide, then let it go”—like a mason hanging a line: “he does not keep staring at the line.” When a thought arises, one should “examine where it is, where it comes from, and where it passes away.” Yet after repeated examination has found nothing to grasp, the instruction is: “do not go looking for its source again.” Finally: “Let stillness be followed by observation, and observation by stillness.”
+The Chinese text is quite practical here. Looking at the tip of the nose means to “take a single look when first entering stillness, establish a guide, then let it go”—like a mason hanging a line: “he does not keep staring at the line.”
 
-I do not yet understand much of the practice described here. But “do not go looking for its source again” gives me pause. It is not a prohibition on thought: the preceding instruction plainly calls for repeated examination. There does, however, seem to be a point beyond which inquiry ceases to be observation and becomes the mind's own activity once more. There is always another layer, and another beneath it, as though sufficient thought would bring us at last to an explanation that left nothing over. Perhaps this is where the mind's impatience lies.
+As for a thought that arises, “examine where it is, where it comes from, and where it passes away. When you’ve pursued these questions again and again and found nothing to grasp, you’ve seen where the thought arises. Do not go looking for its source again.”
+
+I do not yet understand much of the practice described here. But “do not go looking for its source again” gives me pause. It is not a prohibition on thought: the preceding instruction plainly calls for repeated examination. There does, however, seem to be a point beyond which inquiry ceases to be observation and becomes the mind's own activity once more.
+
+Had I stopped at “nothing to grasp” I might well have gone on looking. After all, I hadn’t found the source. But the very next words are “you’ve seen where the thought arises.” If I go on looking, which thought am I observing now? The one I started with, or my determination to find out where it came from?
+
+“Let stillness be followed by observation, and observation by stillness.” There is always another layer, and another beneath it, as though sufficient thought would bring us at last to an explanation that left nothing over. Perhaps this is where the mind's impatience lies.
 
 ### The Thunderstorm
 

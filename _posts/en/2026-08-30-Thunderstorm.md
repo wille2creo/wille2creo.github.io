@@ -27,7 +27,7 @@ This brings to mind Buddhist contemplation, though the two are not the same. The
 
 When a thought arises, how, exactly, am I to observe it? To contemplate “myself” seems to require a lucid, stable self to keep watch, with thoughts arriving as disturbances to that position. To contemplate the thoughts, on the other hand, is all too easily to follow them wherever they lead. The difficulty is in stopping.
 
-The Chinese text is quite practical here. Looking at the tip of the nose means to “take a single look when first entering stillness, establish a guide, then let it go”—like a mason hanging a line: “he does not keep staring at the line.”
+The Chinese text is quite practical here. Looking at the tip of the nose means to “take a single look when first entering stillness, establish a guide, then let it go”—much as a mason hangs a line without staring at it the whole time.
 
 As for a thought that arises, “examine where it is, where it comes from, and where it passes away. When you’ve pursued these questions again and again and found nothing to grasp, you’ve seen where the thought arises. Do not go looking for its source again.”
 

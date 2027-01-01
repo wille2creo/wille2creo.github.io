@@ -15,7 +15,7 @@ There is something particularly ridiculous about this condescending benevolence.
 
 Meanwhile, Jimmy Wong spoke publicly about violence against Asians by Black assailants and raised questions of upbringing, community culture, and responsibility. Errors can be corrected, prejudices challenged. I fail to see why a discussion of this kind should end in dismissal. The Command Zone removed Wong from a show he had helped build and run for years, citing racist remarks. Which of his remarks were racist, and why? I have yet to see a satisfactory explanation from The Command Zone.
 
-Over the decades America has developed sophisticated theories of race and elaborate codes of acceptable speech. Its institutions can display astonishing efficiency in dealing with a man's choice of words. Generations of poverty, violence, and educational deprivation have elicited no comparable urgency. Once an institution has disciplined someone for an objectionable remark, it has something quite definite to show for its efforts against racism. The easier it is to make a public display of moral rectitude, the harder it becomes to effect any substantial change in the world.
+Over the decades America has developed sophisticated theories of race and elaborate codes of acceptable speech. Its institutions can display astonishing efficiency in dealing with someone's choice of words. Generations of poverty, violence, and educational deprivation have elicited no comparable urgency. Once an institution has disciplined someone for an objectionable remark, it has something quite definite to show for its efforts against racism. The easier it is to make a public display of moral rectitude, the harder it becomes to effect any substantial change in the world.
 
 Within a racial politics organized largely around Black–white relations, Asians occupy an awkward position. When America needs evidence of upward mobility, Asians become the model minority. When racial solidarity is invoked, Asians are expected to subordinate their concerns to a greater cause. Even after suffering violence, they are often expected first to demonstrate that they themselves harbor no racial prejudice.
 
@@ -30,7 +30,7 @@ Crime is not external to the social order. It grows from within it. Deindustrial
 Black and white workers, however, faced this transformation on profoundly unequal terms. Slavery, segregation, and housing discrimination had largely determined how much wealth their families had been able to accumulate and what resources they could draw on. Even poor white workers derived material advantages from the racial hierarchy, which divided them from Black workers in much the same economic circumstances. Through the accumulation and inheritance of wealth these inequalities perpetuate themselves from one generation to the next.
 
 The underground economy has its own division of labor. It can organize and exploit the labor of those for whom the legitimate economy has no use. Those who control the capital may eventually transfer their wealth into the legitimate economy. It is the young people further down the chain who bear the risks of the enterprise, sometimes with their lives. As long as the market and the social conditions that sustain it remain intact, dismantling individual criminal organizations will do little to break the cycle.  
-One child goes to prison. Another takes his place.
+One child goes to prison. Another takes their place.
 
 Public institutions operate according to imperatives of their own. Police departments need favorable crime statistics, schools need satisfactory test scores, and politicians need achievements that translate into votes. It is often easier to improve the figures than to improve people's lives. Each institution can successfully meet its objectives while leaving the conditions that produce violence fundamentally unchanged.
 
@@ -45,7 +45,7 @@ Culture acquires a life of its own.
 
 Capital participates in this process as well. The entertainment industry can turn the violence, danger, and struggles for status of street life into profitable cultural commodities. Some accumulate wealth from these representations. Others continue to inhabit the reality being sold.
 
-Why does respect on the street matter so much to a young man? Where else might he earn it, and how is he to make a life for himself that he finds worth living? In condemning a way of life we have yet to reckon with the needs it actually meets.
+Why does respect on the street matter so much to a young person? Where else might they earn it, and how are they to make a life for themselves that they find worth living? In condemning a way of life we have yet to reckon with the needs it actually meets.
 
 In defense of street culture one can recount the whole history of slavery and segregation down to the poverty of the present day, as though a sufficiently thorough account of that history would dispense with the need for cultural criticism.  
 There is a good deal of condescension in this apparent solicitude. White people appear as the makers of history, Black people as its products. Their poverty is inflicted upon them, their culture fashioned for them, their conduct explained entirely by circumstances beyond their control. In the end even their emancipation seems to await somebody else's initiative.
@@ -57,25 +57,25 @@ Creating a different culture requires both human initiative and the material con
 
 ## IV. History's Debts Cannot Be Paid in Innocent Lives
 
-How many ways of living does a child growing up amid poverty and violence get to see? What future can he imagine? We demand that he make the right choices and seldom ask how much choice society has actually given him.
+How many ways of living does a child growing up amid poverty and violence get to see? What future can they imagine? We demand that they make the right choices and seldom ask how much choice society has actually given them.
 
-Yet the people he hurts have often had very little choice themselves. A Chinese worker taking the subway home is under no obligation to pay for America's history of slavery and segregation or for the workings of its economy. Society has a duty to understand those who commit violence. Their victims do not.
+Yet the people they hurt have often had very little choice themselves. A Chinese worker taking the subway home is under no obligation to pay for America's history of slavery and segregation or for the workings of its economy. Society has a duty to understand those who commit violence. Their victims do not.
 
-A structural explanation ought to widen the inquiry into responsibility, bringing under scrutiny social relations and institutions that have long escaped it. In some hands it has precisely the opposite effect, as though, once we had gone far enough back into history, the man who committed the act were relieved of all responsibility for it.
+A structural explanation ought to widen the inquiry into responsibility, bringing under scrutiny social relations and institutions that have long escaped it. In some hands it has precisely the opposite effect, as though, once we had gone far enough back into history, the person who committed the act were relieved of all responsibility for it.
 
 Society does not afford everyone the same range of choices. We cannot disregard that inequality in judging individual responsibility. The point of holding society responsible is to demand action from those who possess resources and power. If social responsibility amounts merely to asking other ordinary people to endure greater risks, then society has not been held responsible at all.
 
 How much wealth would have to be redistributed, how many vested interests disturbed, to secure decent livelihoods, good schools, and safe streets for the people of a single neighborhood? It takes very little to ask someone who has just lost a loved one to spare a thought for the misfortunes of the perpetrator.
 
-Asian suffering carries weight in its own right. It need not serve as another indictment of white supremacy before it deserves political attention. If a victim matters only insofar as his suffering validates a theory, then even in death he remains a character in someone else's narrative.
+Asian suffering carries weight in its own right. It need not serve as another indictment of white supremacy before it deserves political attention. If a victim matters only insofar as their suffering validates a theory, then even in death they remain a character in someone else's narrative.
 
 ## V. Who Can Escape Danger?
 
-A young Black man at the economic margins and a Chinese immigrant who depends on wages may have very different histories and experiences, yet both may possess little power over the conditions of their lives. The violence generated by social exclusion undermines life within Black communities themselves and can reach others who are similarly deprived of resources and power.
+A young Black person at the economic margins and a Chinese immigrant who depends on wages may have very different histories and experiences, yet both may possess little power over the conditions of their lives. The violence generated by social exclusion undermines life within Black communities themselves and can reach others who are similarly deprived of resources and power.
 
 Social antagonisms accumulate vertically, while violence often moves horizontally among those at the bottom.
 
-Safety itself is a resource distributed along class lines. With enough money one can move to a safer neighborhood or give up the subway altogether. A man who has to take the subway every day cannot, by any private exertion of his own, make it safe. His safety depends on the proper functioning of public institutions.
+Safety itself is a resource distributed along class lines. With enough money one can move to a safer neighborhood or give up the subway altogether. Someone who has to take the subway every day cannot, by any private exertion of their own, make it safe. Their safety depends on the proper functioning of public institutions.
 
 As public institutions deteriorate, those with resources have greater incentives to seek private alternatives. Once they cease to depend on these institutions, they may no longer have a direct stake in improving them. Those who still depend on them often have the least money, time, and political influence to demand change.
 
@@ -106,7 +106,7 @@ Some have urged people to stop criticizing Eileen Gu and focus instead on the ca
 
 In fighting for justice today, a movement must also acquire the power to fight for it tomorrow. That means developing a community's capacity to judge its own elites, examine its internal relations of power, and define its interests independently. When solidarity requires those without power to protect the standing of those who possess it, solidarity becomes a means of preserving hierarchy.
 
-Class solidarity must withstand the same scrutiny. Two workers may have any number of interests in common. One of them may still assault the other. A man who lives with the daily prospect of violence cannot be expected to wait for the resolution of class antagonisms before demanding safety.
+Class solidarity must withstand the same scrutiny. Two workers may have any number of interests in common. One of them may still assault the other. Anyone who lives with the daily prospect of violence cannot be expected to wait for the resolution of class antagonisms before demanding safety.
 
 The purpose of solidarity is to build a collective capacity to determine the conditions of our lives, not to impose yet another obligation to sacrifice.
 

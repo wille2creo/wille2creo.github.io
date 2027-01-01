@@ -18,7 +18,7 @@ Wittgenstein remarks somewhere that the aspects of things most important to us e
 Suppose someone asks me who the man at the other end of the room is. “Peter,” I reply. A moment later Peter catches my eye, smiles and calls out my name. “Peter!” I call back.  
 The same word, the same man, the same relation between the name and its bearer. In the first instance I have told someone who Peter is. What have I told Peter in the second? One could spend a lifetime investigating the relation between a name and its bearer. How much of the difference between my two uses of Peter’s name would one discover by investigating that relation?
 
-I think of Wittgenstein’s comparison of his philosophical methods to different therapies. It is a peculiar therapy that consists so largely in reminding a man of what he knows perfectly well.
+I think of Wittgenstein’s comparison of his philosophical methods to different therapies. It is a peculiar therapy that consists so largely in reminding us of what we know perfectly well.
 
 ### II
 
@@ -27,7 +27,7 @@ We stop at the laws of nature as the ancients stopped at God and fate. In this r
 It is a curious reproach to address to an age which has in fact explained so much. To account for the motion of the moon about the earth and the fall of a stone by one and the same law of gravitation was an extraordinary feat of the intellect. Given the laws and the initial conditions, one can calculate where the moon must be at a given time. The conclusion follows necessarily from the premises. Where in the calculation did we establish that nature was under any necessity to conform to our premises?  
 That the motion of the moon and the fall of a stone should admit of so simple and uniform a description is itself a contingent fact about the world.
 
-In a lecture on ethics Wittgenstein asks us to imagine an omniscient man who writes down everything he knows in a book. Somewhere in that book would be the whole history of my life.  
+In a lecture on ethics Wittgenstein asks us to imagine an omniscient person who writes down everything they know in a book. Somewhere in that book would be the whole history of my life.  
 I could look up, among other things, all that I had valued in my life. How far should I have advanced towards an answer to the question of the value of my life?
 
 If the value of my life were itself one more fact of my biography, it would share the contingency of all the others. Such a value could hardly be absolute in Wittgenstein’s sense. One might concede as much and still hope to learn from philosophy what no biographer could tell us. I wonder how much of the attraction of philosophy consists precisely in this hope.
@@ -35,7 +35,7 @@ If the value of my life were itself one more fact of my biography, it would shar
 Towards the end of the *Tractatus* we read that even if all possible scientific questions were answered, the problems of life would remain untouched. There would then be no question left, and this itself would be the answer.
 
 How could the problems of life have remained altogether untouched and there be no question left to ask? A few propositions earlier, Wittgenstein had insisted that if a question could be put at all, it could be answered. The solution of the problem of life is to be seen in the disappearance of the problem.  
-Is this why a man may come to see the meaning of life quite clearly after years of doubt, and yet be unable to say what it is?
+Is this why one may come to see the meaning of life quite clearly after years of doubt, and yet be unable to say what it is?
 
 ### III
 

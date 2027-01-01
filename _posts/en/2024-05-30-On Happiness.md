@@ -24,7 +24,7 @@ It was here that, for me, Badiou became necessary.
 
 ### Happiness
 
-It is easy enough to imagine a man choosing among the possibilities open to him in accordance with his interests and convictions. We take the range of possibilities for granted. Yet the whole organization of the world in which he lives may exclude the very possibility to which he will devote his life. What Badiou calls an event opens up such a possibility. To be faithful to an event is to draw the consequences of what has happened, and often one has to invent the very means of drawing them.
+It is easy enough to imagine someone choosing among the possibilities open to them in accordance with their interests and convictions. We take the range of possibilities for granted. Yet the whole organization of the world in which they live may exclude the very possibility to which they will devote their life. What Badiou calls an event opens up such a possibility. To be faithful to an event is to draw the consequences of what has happened, and often one has to invent the very means of drawing them.
 
 We take the subject of the decision for granted too. For Badiou, it is in the course of this work of fidelity, in the creation of a truth, that one becomes a subject.
 
@@ -41,10 +41,10 @@ We are advised to adjust our expectations, to cultivate gratitude, to want more 
 
 The third chapter of Badiou’s *Happiness* is entitled “To Be Happy, Must We Change the World?” There are moments when being better adapted to the world is not the answer, because the measure supplied by the world is itself what has become intolerable.
 
-A man may have adjusted himself admirably to a life of work which leaves him very little time to read, to make anything of his own, or to take part in deciding how the work itself is to be organized. How much do we know of his capacities from the use to which we have put them?
+Someone may have adjusted admirably to a life of work which leaves them very little time to read, to make anything of their own, or to take part in deciding how the work itself is to be organized. How much do we know of their capacities from the use to which we have put them?
 
 The leisure to pursue mathematics, to paint, to take part in the government of a country has very often been purchased with other people’s time. How easily an account of the division of labor in a society passes for an account of the distribution of human capacities.  
-In the struggle for a shorter working day, working men and women had to find time to meet, to argue among themselves, to decide what to demand and how far they were prepared to go in support of one another. The conduct of their common affairs was itself one of the occupations for which they were supposed to have no time.
+In the struggle for a shorter working day, workers had to find time to meet, to argue among themselves, to decide what to demand and how far they were prepared to go in support of one another. The conduct of their common affairs was itself one of the occupations for which they were supposed to have no time.
 
 Towards the end of the chapter Badiou writes: “How to change the world? The response is truly encouraging: by being happy.”
 
